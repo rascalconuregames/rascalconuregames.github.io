@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kutu Asker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="hud" hidden>
+  <div id="cross"></div><div id="marker">✕</div>
+  <div id="score"><span id="sRed">0</span> - <span id="sBlue">0</span></div>
+  <div id="feed"></div>
+  <div id="hp"></div><div id="ammo"></div>
+  <div id="center"></div>
+  <div id="board" hidden></div>
+</div>
+<div id="hurt"></div>
+<div id="menu">
+  <div class="card">
+    <h1>KUTU ASKER</h1>
+    <input id="name" maxlength="14" placeholder="Adın">
+    <button id="play">Oda kur</button>
+    <div id="share" hidden>
+      <input id="link" readonly>
+      <button id="copy">Linki kopyala</button>
+    </div>
+    <p id="status"></p>
+    <p class="keys">WASD yürü · Shift yavaş · C eğil · Boşluk zıpla · Sol tık ateş · R reload · Tab skor · Esc menü</p>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<script type="module" src="js/game.js"></script>
+</body>
+</html>

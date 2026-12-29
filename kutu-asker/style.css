@@ -1,0 +1,24 @@
+html,body{margin:0;height:100%;overflow:hidden;background:#8fb7d9;font-family:system-ui,sans-serif;user-select:none}
+canvas{display:block}
+#menu{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(10,14,22,.6)}
+#menu[hidden],#hud[hidden],#share[hidden],#board[hidden]{display:none}
+.card{background:#1b2333;color:#fff;border-radius:14px;padding:24px;width:min(380px,90vw);display:flex;flex-direction:column;gap:10px;text-align:center}
+h1{margin:0;letter-spacing:3px}
+input,button{font:600 15px system-ui,sans-serif;border-radius:8px;border:0;padding:11px}
+button{background:#e08a1e;color:#fff;cursor:pointer}
+button:disabled{opacity:.5}
+#share{display:flex;flex-direction:column;gap:8px}
+.keys,#status{font-size:13px;color:#aeb9cc;margin:0}
+#hud{position:fixed;inset:0;pointer-events:none;color:#fff;text-shadow:0 1px 3px #000;font-weight:700}
+#cross,#marker{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+#cross{width:4px;height:4px;background:#fff;box-shadow:0 0 0 1px #000,-9px 0 #fff,9px 0 #fff,0 -9px #fff,0 9px #fff}
+#marker{font-size:28px;opacity:0}
+#score{position:absolute;top:10px;width:100%;text-align:center;font-size:26px}
+#sRed{color:#ff6b5e}#sBlue{color:#6bb4ff}
+#feed{position:absolute;top:12px;right:14px;text-align:right;font-size:14px}
+#hp{position:absolute;left:20px;bottom:16px;font-size:32px}
+#ammo{position:absolute;right:20px;bottom:16px;font-size:32px}
+#center{position:absolute;top:32%;width:100%;text-align:center;font-size:24px}
+#board{position:absolute;top:18%;left:50%;transform:translateX(-50%);background:rgba(15,20,30,.9);border-radius:10px;padding:14px 22px;min-width:320px}
+#board table{width:100%;border-collapse:collapse}#board td{padding:3px 10px;text-align:left}
+#hurt{position:fixed;inset:0;pointer-events:none;box-shadow:inset 0 0 120px 40px #c00;opacity:0}
